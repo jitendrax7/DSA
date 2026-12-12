@@ -4,7 +4,7 @@ public:
 
         int firstL = 0;
         int secL = 0;
-        for (auto i : nums) {
+        for (auto & i : nums) {
             if (abs(firstL) < abs(i)) {
                 secL = firstL;
                 firstL = i;
