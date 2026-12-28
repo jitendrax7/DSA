@@ -6,7 +6,7 @@ public:
         for (int i = 0; i < n; i++) {
             if (lights[i] > 0) {
                 int leftp = max(0, i - lights[i]);
-                int rightp = min(n, i + lights[i]+1);
+                int rightp = min(n, i + lights[i] + 1);
                 lightCoverage[leftp]++;
                 lightCoverage[rightp]--;
             }
