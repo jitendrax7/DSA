@@ -462,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/jitendrax7/DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/jitendrax7/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0778-swim-in-rising-water](https://github.com/jitendrax7/DSA/tree/master/0778-swim-in-rising-water) |
 | [1201-ugly-number-iii](https://github.com/jitendrax7/DSA/tree/master/1201-ugly-number-iii) |
@@ -888,4 +889,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/jitendrax7/DSA/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jitendrax7/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
